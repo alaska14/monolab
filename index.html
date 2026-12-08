@@ -108,6 +108,8 @@
       color: var(--muted); font-size: 0.86rem;
     }
     footer a { color: var(--muted); }
+    .showcase video { width: 100%; height: auto; display: block; background: #0b111b; }
+    .showcase .cap { font-size: 0.82rem; line-height: 1.6; color: var(--muted); margin: 0; padding: 10px 16px 12px; text-align: center; border-top: 1px solid var(--border); }
   </style>
 </head>
 <body>
@@ -135,7 +137,12 @@
     </section>
 
     <div class="showcase">
-      <img src="assets/showcase.png" alt="MonoLab 4-App Suite: ChargeWatts, BrightKeys, FoldAwake, CleanKeys" />
+      <video src="assets/apps/chargewatts-card.mp4" poster="assets/apps/chargewatts-card-poster.jpg" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="ChargeWatts showing charger wattage in the macOS menu bar"></video>
+      <p class="cap">ChargeWatts, in the menu bar: plug in, read the wattage, hover for the live draw.</p>
+    </div>
+
+    <div class="showcase">
+      <img src="assets/showcase.png" alt="MonoLab 4-App Suite: ChargeWatts, BrightKeys, FoldAwake, CleanKeys" loading="lazy" />
     </div>
 
     <section id="apps" class="grid">
