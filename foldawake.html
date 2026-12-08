@@ -34,6 +34,14 @@
     .badge.free { color: var(--green); border-color: rgba(61,220,151,0.35); }
     .lede { color: var(--muted); font-size: 1.06rem; margin: 14px 0 0; }
     .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin: 26px 0 34px; }
+    .media { margin: 0 0 30px; }
+    .media video, .media img { width: 100%; display: block; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); }
+    .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 30px; }
+    .shots img { width: 100%; display: block; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); }
+    .cap { font-size: 0.82rem; line-height: 1.6; color: var(--muted); margin: 10px 0 26px; }
+    .cap a { color: var(--accent); font-size: inherit; text-decoration: none; }
+    .cap a:hover { text-decoration: underline; }
+    @media (max-width: 620px) { .shots { grid-template-columns: 1fr; } }
     .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 10px; font-weight: 600; text-decoration: none; font-size: 0.95rem; border: 1px solid var(--border); }
     .btn-primary { background: #2463d8; color: #fff; border-color: transparent; }
     .btn-primary:hover { background: #1d54bd; }
@@ -78,6 +86,15 @@
       <a class="btn btn-secondary" href="https://github.com/alaska14/foldawake">Read the source</a>
       <a class="btn btn-secondary" href="https://monolabapps.gumroad.com/l/suite">All four in one bundle ($6.99)</a>
     </div>
+
+    <div class="media">
+      <img src="assets/apps/foldawake-1.jpg" alt="FoldAwake menu-bar control for closed-lid clamshell mode" />
+    </div>
+    <div class="shots">
+      <img src="assets/apps/foldawake-2.jpg" alt="FoldAwake settings with auto-dim and thermal guard" loading="lazy" />
+      <img src="assets/apps/foldawake-3.jpg" alt="MonoLab foldawake screenshot" loading="lazy" />
+    </div>
+    <p class="cap">The app in use. <a href="https://github.com/alaska14/foldawake">MIT source</a> · <a href="https://monolabapps.gumroad.com/l/foldawake">$2.99 on Gumroad</a></p>
 
     <p>macOS normally forces your MacBook to sleep the moment you close the lid unless it is on AC power with an external display attached. FoldAwake gives you a one-click menu bar toggle for closed-lid use on battery or AC, with no external display required.</p>
     <p>Renders and builds keep running with the screen off, and a Thermal Guardian failsafe sleeps the machine if it gets too hot with the lid shut.</p>
